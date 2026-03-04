@@ -33,7 +33,7 @@
 <meta property="og:image" content="https://iialfad-jh.github.io/images/hops/7.png">
 <meta property="og:image" content="https://iialfad-jh.github.io/images/hops/6.png">
 <meta property="article:published_time" content="2026-01-29T07:35:55.000Z">
-<meta property="article:modified_time" content="2026-01-29T08:53:57.104Z">
+<meta property="article:modified_time" content="2026-01-30T06:49:14.873Z">
 <meta property="article:author" content="ZJH">
 <meta property="article:tag" content="Gaussian Random Projection(GRP)">
 <meta property="article:tag" content="Hyperdimensional One Place Signatures(HDC)">
@@ -191,13 +191,13 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">4</span>
+          <span class="site-state-item-count">6</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">9</span>
+        <span class="site-state-item-count">13</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -257,9 +257,15 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
-      
 
-      <time title="创建时间：2026-01-29 15:35:55 / 修改时间：16:53:57" itemprop="dateCreated datePublished" datetime="2026-01-29T15:35:55+08:00">2026-01-29</time>
+      <time title="创建时间：2026-01-29 15:35:55" itemprop="dateCreated datePublished" datetime="2026-01-29T15:35:55+08:00">2026-01-29</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-01-30 14:49:14" itemprop="dateModified" datetime="2026-01-30T14:49:14+08:00">2026-01-30</time>
     </span>
 
   
@@ -276,7 +282,7 @@
         <i class="far fa-file-word"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>2.6k</span>
+      <span>2.7k</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
@@ -300,7 +306,7 @@
 <p><strong>核心任务：</strong> 视觉地点识别（Visual Place Recognition, VPR）在剧烈环境变化下的鲁棒性提升</p>
 </blockquote>
 <p><strong>本文介绍的 HOPS (Hyperdimensional One Place Signatures) 方法，通过一种超维计算（Hyperdimensional Computing, HDC）框架，旨在解决传统多参考系VPR方法中计算成本与存储需求随参考地图数量线性增长的问题，同时显著提升地点识别的召回率。</strong></p>
-<img src="/images/hops/inreoduction.png" alt="using hyperdimensional computing to fuse descriptors from multiple reference sets with no dimensionality increase." style="width: 80%; display: block; margin: 0 auto;" />
+<img src="/images/hops/inreoduction.png" alt="using hyperdimensional computing to fuse descriptors from multiple reference sets with no dimensionality increase." style="width: 50%; display: block; margin: 0 auto;" />
 <span id="more"></span>
 
 <hr>
@@ -333,6 +339,7 @@
 <img src="/images/hops/4.png" alt="provides insights into how the HOPS fused descriptors are improving VPR performance" style="width: 50%; display: block; margin: 0 auto;" />
 
 <p><em>上图：使用 SALAD 描述符在 Oxford RobotCar 组上进行顶部 VPR 匹配的匹配误差密度图（以帧为单位测量误差，RobotCar 的误差约为 1m&#x2F;帧）。对于已经高性能的 VPR 描述符，我们的 HOPS 融合描述符能够进一步减少已经非常接近真实匹配的匹配错误，消除空间上接近位置的歧义。底部：对于性能较低的基线，例如 NetVLAD，我们的 HOPS 融合描述符也纠正了大量的大错误。</em></p>
+<p>通过数‘猜错了几张照片’来衡量误差的。因为在这个数据集里，两张相邻照片之间大概隔了 1 米远，所以猜错 N 张照片，大约就等于定位偏了 N 米。”</p>
 </li>
 <li><p><strong>与多参考系基线对比</strong>：<br>相较于“参考系池化（Pooling）”和“距离矩阵平均（Distance Matrix Averaging）”等传统多参考系方法，HOPS 不仅取得了相当甚至更高的精度，更关键的是避免了计算复杂度的线性增长。HOPS 证明了简单的向量叠加在高维空间具有强大的去噪和特征增强能力。</p>
 <p><em>同上图</em></p>
@@ -343,7 +350,7 @@
 <p><em>使用高斯随机投影降低维度时，Oxford RobotCar Dusk 集中不同 VPR 描述符的 Recall@1 性能。我们的 HOPS 融合描述符能够保持最高的 R@1，允许替代用途，其中描述符维度可以减少高达 97%，同时超过全尺寸的最佳单参考性能。</em></p>
 </li>
 <li><p><strong>合成数据增强效果</strong>：<br>实验证实，在缺乏真实多环境参考图的情况下，融合合成的增强图像（Synthetic Image Augmentations）也能带来性能提升，这进一步扩展了该方法的适用范围。</p>
-<img src="/images/hops/6.png" alt="Recall@1 on RobotCar datasets Using Synthetic Changes" style="width: 80%; display: block; margin: 0 auto;" />
+<img src="/images/hops/6.png" alt="Recall@1 on RobotCar datasets Using Synthetic Changes" style="width: 50%; display: block; margin: 0 auto;" />
 
 <p><em>使用综合更改对 RobotCar 数据集进行 Recall@1</em></p>
 </li>
@@ -373,6 +380,9 @@
                 </a>
             </div>
             <div class="post-nav-item">
+                <a href="/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/" rel="next" title="chatgpt加上高德地图会怎么样">
+                  chatgpt加上高德地图会怎么样 <i class="fa fa-angle-right"></i>
+                </a>
             </div>
           </div>
     </footer>
@@ -403,13 +413,13 @@
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">8k</span>
+    <span title="站点总字数">12k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">31 分钟</span>
+    <span title="站点阅读时长">45 分钟</span>
   </span>
 </div>
 <div class="busuanzi-count">

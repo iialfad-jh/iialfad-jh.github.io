@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"iialfad-jh.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.26.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="MCP（Multi-modal Capability Provider）的出现，标志着AI应用进入了一个全新阶段。它不再是简单的文本对话工具，而是能够与各种外部系统无缝连接的智能助手。 这里可以用一句更工程化的描述：MCP 是一套“让大模型以工具方式调用外部能力”的标准协议&#x2F;接口层。大模型通过 MCP 能拿到一组可调用的工具（tools），例如：地理编码、逆地理编码、POI 搜索、路线规">
+<meta property="og:type" content="article">
+<meta property="og:title" content="chatgpt加上高德地图会怎么样">
+<meta property="og:url" content="https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/index.html">
+<meta property="og:site_name" content="IIALFAD">
+<meta property="og:description" content="MCP（Multi-modal Capability Provider）的出现，标志着AI应用进入了一个全新阶段。它不再是简单的文本对话工具，而是能够与各种外部系统无缝连接的智能助手。 这里可以用一句更工程化的描述：MCP 是一套“让大模型以工具方式调用外部能力”的标准协议&#x2F;接口层。大模型通过 MCP 能拿到一组可调用的工具（tools），例如：地理编码、逆地理编码、POI 搜索、路线规">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/7.png">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/6.png">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/2.png">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/3.png">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/5.png">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/chatgptAmap/1.png">
+<meta property="article:published_time" content="2026-03-04T09:27:29.000Z">
+<meta property="article:modified_time" content="2026-03-04T10:12:56.263Z">
+<meta property="article:author" content="ZJH">
+<meta property="article:tag" content="AMap">
+<meta property="article:tag" content="MCP">
+<meta property="article:tag" content="chatgpt">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://iialfad-jh.github.io/images/chatgptAmap/7.png">
+
+
+<link rel="canonical" href="https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/","path":"2026/03/04/chatgpt加上高德地图会怎么样/","title":"chatgpt加上高德地图会怎么样"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>chatgpt加上高德地图会怎么样 | IIALFAD</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+  
+
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
+<script src="/js/third-party/math/mathjax.js" defer></script>
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="IIALFAD" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">IIALFAD</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">一个 RUNOOB 博客</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E5%85%B7%E4%BD%93%E6%93%8D%E4%BD%9C"><span class="nav-text">具体操作</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%B3%A8%E5%86%8C%E5%A5%BD%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98%E4%BB%A5%E5%8F%8A%E8%8E%B7%E5%BE%97API"><span class="nav-text">注册好高德地图开发人员以及获得API</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%9C%A8chatgpt%E4%B8%AD%E6%B7%BB%E5%8A%A0MCP"><span class="nav-text">在chatgpt中添加MCP</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%8F%90%E7%A4%BA%E8%AF%8D%E6%A8%A1%E6%9D%BF"><span class="nav-text">提示词模板</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="ZJH"
+      src="/images/avatar.jpeg">
+  <p class="site-author-name" itemprop="name">ZJH</p>
+  <div class="site-description" itemprop="description">学习笔记</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">6</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">13</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="mailto:jiahhhao@outlook.com" title="E-Mail → mailto:jiahhhao@outlook.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpeg">
+      <meta itemprop="name" content="ZJH">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="IIALFAD">
+      <meta itemprop="description" content="学习笔记">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="chatgpt加上高德地图会怎么样 | IIALFAD">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          chatgpt加上高德地图会怎么样
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-03-04 17:27:29 / 修改时间：18:12:56" itemprop="dateCreated datePublished" datetime="2026-03-04T17:27:29+08:00">2026-03-04</time>
+    </span>
+
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>1.9k</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>7 分钟</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>MCP（Multi-modal Capability Provider）的出现，标志着AI应用进入了一个全新阶段。它不再是简单的文本对话工具，而是能够与各种外部系统无缝连接的智能助手。</p>
+<p>这里可以用一句更工程化的描述：MCP 是一套“让大模型以工具方式调用外部能力”的标准协议&#x2F;接口层。大模型通过 MCP 能拿到一组可调用的工具（tools），例如：地理编码、逆地理编码、POI 搜索、路线规划、距离&#x2F;时间估算、天气查询等。你在对话里提出需求后，大模型会把自然语言拆解成工具调用（参数化请求），再把工具返回结果整理成你想要的输出。</p>
+<p>我们都用过高德地图做导航、打车，但要找两人中间的聚会点，却不那么容易。因为两点之间会有很多商圈，不同商圈里还有不同的咖啡厅，在手机上面选择起来很麻烦。</p>
+<p>但在给大模型加上MCP后，这一切变得简单了，为什么呢？</p>
+<p>因为在高德地图App中，我们没法精确找到中间点坐标，但大模型+MCP可以：</p>
+<span id="more"></span>
+
+<ol>
+<li><p>先找到我的坐标<br>这一步通常对应“地理定位”或“把地址&#x2F;地点名转为经纬度（地理编码）”。如果你不希望模型读取你设备定位，也可以手动提供出发点地址&#x2F;地标。</p>
+</li>
+<li><p>再找到对方的坐标<br>你可以给出对方的位置描述（比如“地铁×号线××站”或“某商场”），模型通过地理编码得到经纬度。</p>
+</li>
+<li><p>计算出两个坐标的中点<br>中点可以用经纬度简单平均得到近似值；如果要更严谨（球面距离），也能做更精确的计算。对“同城范围”聚会而言，简单平均通常够用。</p>
+</li>
+<li><p>以中点为中心搜索咖啡馆<br>这一步通常是“周边 POI 搜索”。你可以给半径（如 1km&#x2F;2km）、关键词（咖啡&#x2F;自习&#x2F;安静&#x2F;插座）、以及排序偏好（距离优先&#x2F;评分优先）等。</p>
+</li>
+<li><p>把符合条件的咖啡馆罗列出来<br>工具返回的 POI 列表一般包含名称、地址、经纬度、电话、距离、部分还会有营业时间&#x2F;评分（取决于接口返回字段）。模型会再做过滤与排序。</p>
+</li>
+<li><p>将文字转换为可视化网页呈现<br>这是“结果呈现层”。你可以让模型输出 Markdown 表格、清单，或生成一个简单 HTML 页面（比如带地图链接、路线链接、按钮）。</p>
+</li>
+</ol>
+<p>示例(为了方便省去了很多)：</p>
+<blockquote>
+<p>prompt: “我和朋友约咖啡，请你使用高德 MCP：<br>          1）把我的位置 湖南长沙阜埠河地铁站 和朋友位置 湖南长沙地铁2号线橘子洲站 ；<br>          2）计算中点（同城可用经纬度平均作为近似）；<br>          3）以中点为中心搜索 1km 内咖啡馆；<br>结果：可以通过chatgpt来调用高德地图的一些工具。“<br><img src="/images/chatgptAmap/7.png" alt="1" style="width: 60%; display: block; margin: 0 auto;" /></p>
+</blockquote>
+<h1 id="具体操作"><a href="#具体操作" class="headerlink" title="具体操作"></a>具体操作</h1><p>在开始之前，建议读者先明确两点：</p>
+<ul>
+<li>你要接入的是“高德官方 MCP Server（远程服务）”，ChatGPT 里只需要配置一个 MCP Server URL（包含你的 key）。</li>
+<li>高德 key 相当于调用凭证（credential）。不要在公共仓库&#x2F;公开文档里明文暴露；如果必须分享截图，尽量打码 key。</li>
+</ul>
+<h2 id="注册好高德地图开发人员以及获得API"><a href="#注册好高德地图开发人员以及获得API" class="headerlink" title="注册好高德地图开发人员以及获得API"></a>注册好高德地图开发人员以及获得API</h2><p>链接： <a target="_blank" rel="noopener" href="https://lbs.amap.com/">https://lbs.amap.com/</a></p>
+<p>注册好后点击左侧的应用管理-&gt;我的应用进行创建</p>
+<p>首先创建应用，之后在应用中创建API</p>
+<p>在API创建的时候的服务平台选择web服务。</p>
+<p>为什么是“Web服务”：</p>
+<ul>
+<li>MCP Server 属于“服务端接口调用”形态（你把 key 放在 URL 里，ChatGPT 作为客户端去访问高德的 MCP 服务），更贴近 Web 服务的调用方式。</li>
+<li>“Web端(JS API)”通常用于浏览器前端加载脚本的场景，常见还会配置域名白名单。我们这里不是在你的网页里调用 JS SDK，而是 ChatGPT 通过 URL 请求去调用接口，所以不优先选 JS API。</li>
+</ul>
+<img src="/images/chatgptAmap/6.png" alt="" style="width: 50%; display: block; margin: 0 auto;" />
+
+<p>建好之后如下图： <img src="/images/chatgptAmap/2.png" alt="" style="width: 80%; display: block; margin: 0 auto;" /></p>
+<p>补充说明（术语解释）：</p>
+<ul>
+<li>Key：高德分配给你的访问凭证。放在请求里用来标识调用者与计费&#x2F;配额统计。</li>
+<li>配额&#x2F;限流：高德一般会对 key 有调用次数限制。测试阶段问题不大，正式用要留意控制频率。</li>
+<li>安全设置：有的平台可以设置 IP 白名单&#x2F;Referer 白名单等。若你设置了过强限制，ChatGPT 从其出网 IP 访问可能会被拒绝，建议先跑通再逐步加安全策略。</li>
+</ul>
+<h2 id="在chatgpt中添加MCP"><a href="#在chatgpt中添加MCP" class="headerlink" title="在chatgpt中添加MCP"></a>在chatgpt中添加MCP</h2><p>首先找到设置中的应用（如果不是开发者模式先点击高级选项，开启开发者模式） <img src="/images/chatgptAmap/3.png" alt="" style="width: 50%; display: block; margin: 0 auto;" /></p>
+<p>点击创建应用，在MCP 服务器 URL 中填写 *<a target="_blank" rel="noopener" href="https://mcp.amap.com/mcp?key=%E4%BD%A0%E7%9A%84%E9%AB%98%E5%BE%B7Key*%E3%80%82%E5%9C%A8%E8%BA%AB%E4%BB%BD%E9%AA%8C%E8%AF%81%E9%80%89%E9%A1%B9%E4%B8%AD%E9%80%89%E6%8B%A9%E6%9C%AA%E6%8E%88%E6%9D%83%E3%80%82">https://mcp.amap.com/mcp?key=你的高德Key*。在身份验证选项中选择未授权。</a></p>
+<p>为什么这里要选“未授权&#x2F;无认证（No authentication）”：</p>
+<ul>
+<li>你已经把 key 放在 URL 的 query 参数里了，这就是高德 MCP Server 的认证方式之一。</li>
+<li>OAuth 是另一套“授权登录流程”，需要 client_id、client_secret、回调地址等配套信息。高德官方 MCP 这种 <code>?key=</code> 的用法不需要 OAuth，如果你误选 OAuth，ChatGPT 可能会强制走 OAuth 流程导致无法连通。</li>
+</ul>
+<p>另外，一个非常关键但容易忘的点：</p>
+<ul>
+<li>页面底部通常会有“风险提示&#x2F;我了解并继续”的勾选项，不勾就无法创建。</li>
+</ul>
+<img src="/images/chatgptAmap/5.png" alt="" style="width: 40%; display: block; margin: 0 auto;" />
+
+<p>补充说明（排错与验证）：</p>
+<p>1）如何验证配置成功<br>创建完应用并启用后，在 ChatGPT 对话里直接发一条“只需要调用一次工具就能回答”的问题，例如：</p>
+<ul>
+<li>“把【北京市朝阳区望京SOHO】转换成经纬度。”</li>
+</ul>
+<img src="/images/chatgptAmap/1.png" alt="" style="width: 60%; display: block; margin: 0 auto;" />
+
+
+<p>如果工具能被调用，并返回结构化结果（地点列表&#x2F;坐标等），说明 MCP 连接正常。</p>
+<p>2）如果调用失败，常见原因</p>
+<ul>
+<li>身份验证选错：把 OAuth 改成“未授权&#x2F;无认证”。</li>
+<li>Key 类型不匹配：高德后台创建 key 时选择了 JS API，而你在用 Web 服务形态访问（或者反过来）。建议按本文选择 Web 服务。</li>
+<li>Key 限制过强：例如绑定了特定 IP&#x2F;域名白名单，导致 ChatGPT 出网访问被拒。先取消限制跑通，再逐步收紧。</li>
+<li>网络&#x2F;协议兼容：个别客户端对 SSE&#x2F;HTTP 支持差异。如果遇到问题，可尝试高德 MCP 的 SSE 入口（如果文档提供）：<code>https://mcp.amap.com/sse?key=你的高德Key</code>（仅作为备选）。</li>
+</ul>
+<h2 id="提示词模板"><a href="#提示词模板" class="headerlink" title="提示词模板"></a>提示词模板</h2><p>补充一个和朋友约定见面地点模板，复制即可用：</p>
+<ul>
+<li>“我和朋友约咖啡，请你使用高德 MCP：<br>1）把我的位置 A 和朋友位置 B；<br>2）计算中点（同城可用经纬度平均作为近似）；<br>3）以中点为中心搜索 1km 内咖啡馆；</li>
+</ul>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/chatgpt/" rel="tag"># chatgpt</a>
+              <a href="/tags/MCP/" rel="tag"># MCP</a>
+              <a href="/tags/AMap/" rel="tag"># AMap</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/01/29/HOPS/" rel="prev" title="顶会论文阅读[3&#x2F;] | ICCV 2025 | HOPS">
+                  <i class="fa fa-angle-left"></i> 顶会论文阅读[3/] | ICCV 2025 | HOPS
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">ZJH</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+    <span title="站点总字数">12k</span>
+  </span>
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-coffee"></i>
+    </span>
+    <span title="站点阅读时长">45 分钟</span>
+  </span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+
+<!--
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div> -->
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

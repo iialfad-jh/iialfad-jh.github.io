@@ -6,7 +6,7 @@
   <link href="https://iialfad-jh.github.io/atom.xml" rel="self"/>
   
   <link href="https://iialfad-jh.github.io/"/>
-  <updated>2026-01-29T08:53:57.104Z</updated>
+  <updated>2026-03-04T10:12:56.263Z</updated>
   <id>https://iialfad-jh.github.io/</id>
   
   <author>
@@ -17,11 +17,36 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>chatgpt加上高德地图会怎么样</title>
+    <link href="https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/"/>
+    <id>https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/</id>
+    <published>2026-03-04T09:27:29.000Z</published>
+    <updated>2026-03-04T10:12:56.263Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;MCP（Multi-modal Capability Provider）的出现，标志着AI应用进入了一个全新阶段。它不再是简单的文本对话工具，而是能够与各种外部系统无缝连接的智能助手。&lt;/p&gt;
+&lt;p&gt;这里可以用一句更工程化的描述：MCP 是一套“让大模型以工具方式调用外部能力”的标准协议&amp;#x2F;接口层。大模型通过 MCP 能拿到一组可调用的工具（tools），例如：地理编码、逆地理编码、POI 搜索、路线规划、距离&amp;#x2F;时间估算、天气查询等。你在对话里提出需求后，大模型会把自然语言拆解成工具调用（参数化请求），再把工具返回结果整理成你想要的输出。&lt;/p&gt;
+&lt;p&gt;我们都用过高德地图做导航、打车，但要找两人中间的聚会点，却不那么容易。因为两点之间会有很多商圈，不同商圈里还有不同的咖啡厅，在手机上面选择起来很麻烦。&lt;/p&gt;
+&lt;p&gt;但在给大模型加上MCP后，这一切变得简单了，为什么呢？&lt;/p&gt;
+&lt;p&gt;因为在高德地图App中，我们没法精确找到中间点坐标，但大模型+MCP可以：&lt;/p&gt;</summary>
+    
+    
+    
+    
+    <category term="chatgpt" scheme="https://iialfad-jh.github.io/tags/chatgpt/"/>
+    
+    <category term="MCP" scheme="https://iialfad-jh.github.io/tags/MCP/"/>
+    
+    <category term="AMap" scheme="https://iialfad-jh.github.io/tags/AMap/"/>
+    
+  </entry>
+  
+  <entry>
     <title>顶会论文阅读[3/] | ICCV 2025 | HOPS</title>
     <link href="https://iialfad-jh.github.io/2026/01/29/HOPS/"/>
     <id>https://iialfad-jh.github.io/2026/01/29/HOPS/</id>
     <published>2026-01-29T07:35:55.000Z</published>
-    <updated>2026-01-29T08:53:57.104Z</updated>
+    <updated>2026-01-30T06:49:14.873Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;【论文解读】HOPS：一种超维单点符号来表示所有地点&quot;&gt;&lt;a href=&quot;#【论文解读】HOPS：一种超维单点符号来表示所有地点&quot; class=&quot;headerlink&quot; title=&quot;【论文解读】HOPS：一种超维单点符号来表示所有地点&quot;&gt;&lt;/a&gt;【论文解读】HOPS：一种超维单点符号来表示所有地点&lt;/h1&gt;&lt;blockquote&gt;
@@ -31,7 +56,7 @@
 &lt;p&gt;&lt;strong&gt;核心任务：&lt;/strong&gt; 视觉地点识别（Visual Place Recognition, VPR）在剧烈环境变化下的鲁棒性提升&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;&lt;strong&gt;本文介绍的 HOPS (Hyperdimensional One Place Signatures) 方法，通过一种超维计算（Hyperdimensional Computing, HDC）框架，旨在解决传统多参考系VPR方法中计算成本与存储需求随参考地图数量线性增长的问题，同时显著提升地点识别的召回率。&lt;/strong&gt;&lt;/p&gt;
-&lt;img src=&quot;/images/hops/inreoduction.png&quot; alt=&quot;using hyperdimensional computing to fuse descriptors from multiple reference sets with no dimensionality increase.&quot; style=&quot;width: 80%; display: block; margin: 0 auto;&quot; /&gt;</summary>
+&lt;img src=&quot;/images/hops/inreoduction.png&quot; alt=&quot;using hyperdimensional computing to fuse descriptors from multiple reference sets with no dimensionality increase.&quot; style=&quot;width: 50%; display: block; margin: 0 auto;&quot; /&gt;</summary>
     
     
     
@@ -117,6 +142,24 @@
     
     
     <category term="Algorithm" scheme="https://iialfad-jh.github.io/tags/Algorithm/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>数模心得</title>
+    <link href="https://iialfad-jh.github.io/2023/11/23/%E6%95%B0%E6%A8%A1%E5%BF%83%E5%BE%97/"/>
+    <id>https://iialfad-jh.github.io/2023/11/23/%E6%95%B0%E6%A8%A1%E5%BF%83%E5%BE%97/</id>
+    <published>2023-11-23T13:47:39.000Z</published>
+    <updated>2026-02-01T13:52:58.123Z</updated>
+    
+    
+    <summary type="html">&lt;h1 id=&quot;数模心得&quot;&gt;&lt;a href=&quot;#数模心得&quot; class=&quot;headerlink&quot; title=&quot;数模心得&quot;&gt;&lt;/a&gt;数模心得&lt;/h1&gt;&lt;h2 id=&quot;前沿&quot;&gt;&lt;a href=&quot;#前沿&quot; class=&quot;headerlink&quot; title=&quot;前沿&quot;&gt;&lt;/a&gt;前沿&lt;/h2&gt;&lt;p&gt;在大学一共和队友参加了四次数模，从今年过年开始的MathorCup大数据，到中旬的电工杯，到万众瞩目的国赛，最后是前几天结束的数维杯。走过很多坑，也有很多收获，在这里总结一下吧。&lt;/p&gt;
+&lt;p&gt;所有的结果：&lt;br&gt;&lt;img src=&quot;/images/shumo/1.png&quot; alt=&quot;结果&quot; style=&quot;width: 80%; display: block; margin: 0 auto;&quot; /&gt;&lt;/p&gt;</summary>
+    
+    
+    
+    
+    <category term="数学建模（本科）" scheme="https://iialfad-jh.github.io/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1%EF%BC%88%E6%9C%AC%E7%A7%91%EF%BC%89/"/>
     
   </entry>
   
