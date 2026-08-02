@@ -6,7 +6,7 @@
   <link href="https://iialfad-jh.github.io/atom.xml" rel="self"/>
   
   <link href="https://iialfad-jh.github.io/"/>
-  <updated>2026-07-01T12:44:59.235Z</updated>
+  <updated>2026-08-02T09:20:00.006Z</updated>
   <id>https://iialfad-jh.github.io/</id>
   
   <author>
@@ -15,6 +15,25 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>AAAI2027 投稿记录</title>
+    <link href="https://iialfad-jh.github.io/2026/08/02/AAAI2027-%E6%8A%95%E7%A8%BF%E8%AE%B0%E5%BD%95/"/>
+    <id>https://iialfad-jh.github.io/2026/08/02/AAAI2027-%E6%8A%95%E7%A8%BF%E8%AE%B0%E5%BD%95/</id>
+    <published>2026-08-02T08:46:09.000Z</published>
+    <updated>2026-08-02T09:20:00.006Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;昨天，AAAI 的附录和补充材料提交结束，也标志着这次论文投稿工作正式告一段落。接下来要做的，就是等待评审结果。&lt;/p&gt;
+&lt;p&gt;这是我第一次完整地进行论文写作和投稿，整个过程中踩了不少坑。趁现在记忆还比较清晰，将这些问题和经验记录下来，避免以后再次犯同样的错误。&lt;/p&gt;
+&lt;img src=&quot;/images/AAAI2027/aaai2027.png&quot; alt=&quot;notifications&quot; style=&quot;width: 70%; display: block; margin: 0 auto;&quot; /&gt;</summary>
+    
+    
+    
+    
+    <category term="AAAI2027" scheme="https://iialfad-jh.github.io/tags/AAAI2027/"/>
+    
+  </entry>
   
   <entry>
     <title>研一学习生活总结</title>
@@ -38,7 +57,7 @@
     <link href="https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/"/>
     <id>https://iialfad-jh.github.io/2026/03/04/chatgpt%E5%8A%A0%E4%B8%8A%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E4%BC%9A%E6%80%8E%E4%B9%88%E6%A0%B7/</id>
     <published>2026-03-04T09:27:29.000Z</published>
-    <updated>2026-03-04T10:24:29.510Z</updated>
+    <updated>2026-07-07T02:45:50.899Z</updated>
     
     
     <summary type="html">&lt;p&gt;MCP（Multi-modal Capability Provider）的出现，标志着AI应用进入了一个全新阶段。它不再是简单的文本对话工具，而是能够与各种外部系统无缝连接的智能助手。&lt;/p&gt;
@@ -120,7 +139,7 @@
     <link href="https://iialfad-jh.github.io/2026/01/22/Less-Static-More-Private/"/>
     <id>https://iialfad-jh.github.io/2026/01/22/Less-Static-More-Private/</id>
     <published>2026-01-22T05:07:41.000Z</published>
-    <updated>2026-07-01T12:17:33.293Z</updated>
+    <updated>2026-07-09T09:09:12.590Z</updated>
     
     
     <summary type="html">&lt;h1 id=&quot;【论文解读】GenPriv：基于生成式解耦学习的可迁移隐私保护动作识别&quot;&gt;&lt;a href=&quot;#【论文解读】GenPriv：基于生成式解耦学习的可迁移隐私保护动作识别&quot; class=&quot;headerlink&quot; title=&quot;【论文解读】GenPriv：基于生成式解耦学习的可迁移隐私保护动作识别&quot;&gt;&lt;/a&gt;【论文解读】GenPriv：基于生成式解耦学习的可迁移隐私保护动作识别&lt;/h1&gt;&lt;blockquote&gt;
