@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 8.1.1">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"iialfad-jh.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.26.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="CVPR 终于交完了，AAAI 的录用通知也收到了。趁还记得最后几天是怎么过的，记一下这次投稿。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CVPR投稿结束&amp;AAAI结果">
+<meta property="og:url" content="https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/index.html">
+<meta property="og:site_name" content="IIALFAD">
+<meta property="og:description" content="CVPR 终于交完了，AAAI 的录用通知也收到了。趁还记得最后几天是怎么过的，记一下这次投稿。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://iialfad-jh.github.io/images/AAAI2027/aaai-27-acceptance.png">
+<meta property="article:published_time" content="2026-12-04T08:08:47.000Z">
+<meta property="article:modified_time" content="2026-12-04T08:14:32.713Z">
+<meta property="article:author" content="陶大同">
+<meta property="article:tag" content="AAAI2027">
+<meta property="article:tag" content="CVPR">
+<meta property="article:tag" content="心得">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://iialfad-jh.github.io/images/AAAI2027/aaai-27-acceptance.png">
+
+
+<link rel="canonical" href="https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/","path":"2026/12/04/cvpr-submission-and-aaai-result/","title":"CVPR投稿结束&AAAI结果"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>CVPR投稿结束&AAAI结果 | IIALFAD</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+  
+
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
+<script src="/js/third-party/math/mathjax.js" defer></script>
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="IIALFAD" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">IIALFAD</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">世界大同</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BB%8E%E6%8D%A2%E6%96%B9%E5%90%91%E5%88%B0%E4%BA%A4-CVPR"><span class="nav-text">从换方向到交 CVPR</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%8B%E6%AC%A1%E6%83%B3%E8%AE%B0%E4%BD%8F%E7%9A%84%E4%BA%94%E4%BB%B6%E4%BA%8B"><span class="nav-text">下次想记住的五件事</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#AAAI-%E5%BD%95%E7%94%A8%E4%BA%86"><span class="nav-text">AAAI 录用了</span></a></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="陶大同"
+      src="/images/avatar.jpeg">
+  <p class="site-author-name" itemprop="name">陶大同</p>
+  <div class="site-description" itemprop="description">Universal Harmony</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">10</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">15</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="mailto:jiahhhao@outlook.com" title="E-Mail → mailto:jiahhhao@outlook.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpeg">
+      <meta itemprop="name" content="陶大同">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="IIALFAD">
+      <meta itemprop="description" content="Universal Harmony">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="CVPR投稿结束&amp;AAAI结果 | IIALFAD">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          CVPR投稿结束&AAAI结果
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-04 16:08:47 / 修改时间：16:14:32" itemprop="dateCreated datePublished" datetime="2026-12-04T16:08:47+08:00">2026-12-04</time>
+    </span>
+
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+    <span class="post-meta-break"></span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-word"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>1.1k</span>
+    </span>
+    <span class="post-meta-item" title="阅读时长">
+      <span class="post-meta-item-icon">
+        <i class="far fa-clock"></i>
+      </span>
+      <span class="post-meta-item-text">阅读时长 &asymp;</span>
+      <span>2 分钟</span>
+    </span>
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>CVPR 终于交完了，AAAI 的录用通知也收到了。趁还记得最后几天是怎么过的，记一下这次投稿。</p>
+<span id="more"></span>
+
+<h2 id="从换方向到交-CVPR"><a href="#从换方向到交-CVPR" class="headerlink" title="从换方向到交 CVPR"></a>从换方向到交 CVPR</h2><p>这次投 CVPR 做的是 RPGG。研一上放假前的最后一天，导师跟我说了这个方向。那天我其实挺难过的，感觉怎么又换主题了，手上的东西还没做明白，接下来又得从头学。研一下刚开学，我在 RPGG 和 AAAI 两边来回切。到五月，手上的事情一多，RPGG 基本就搁下了。</p>
+<p>等 AAAI 投完、暑假结束返校，我才把 RPGG 捡起来。那时还想着一个多月应该能赶上 ICLR，现在想想确实有点高看自己了。最初的想法还很粗，实验细节也没想好，连有些对照到底公不公平都说不清楚。ICLR 截稿后，我又从头梳理了一遍，把之前没想透的地方重新过了一遍。</p>
+<p>后来忙了差不多一周 AAAI rebuttal，回来一看，留给 CVPR 的时间已经没多少了。那几天白天补对照、换随机种子，有空就写一点论文。显卡本来就紧，最多还同时挤着跑三个实验。等到集中写正文，还是熟悉的中英文混写，写着写着再去画图。这次画图倒是比上一次有思路了。我发现，颜色留给关键模块和容易混淆的部分就够了，其余部分用低饱和度的颜色，读者一眼就知道该先看哪里。</p>
+<p>交完摘要时，全文其实已经写得差不多了，后来导师每改一轮，就要对我的英文无语一次。我心想，这里面不少还是 Codex 给我翻译的呢。回头看，确实有很多细节自己没仔细核对。直到最后一天，导师还没看完实验部分。快提交的时候，他在前面删方法，我在后面加实验，字数一减一加，最后居然还多了整整半页。现在想想挺难绷，那半页里有些话其实可以省掉。好在该补的实验，应该都补上了。</p>
+<h2 id="下次想记住的五件事"><a href="#下次想记住的五件事" class="headerlink" title="下次想记住的五件事"></a>下次想记住的五件事</h2><ol>
+<li><strong>先把实验设计想清楚。</strong> 尤其要提前想好怎么公平比较，把对照条件和评测流程定下来。等结果都跑出来才发现比较条件不一致，前面的时间就白花了。</li>
+<li><strong>找想法时多试几轮，先做小验证。</strong> 可以让 AI 从几个不同角度帮忙发散，再用小规模实验筛一轮。值得继续的想法，再投入算力完整训练。</li>
+<li><strong>数学推导得自己过一遍。</strong> 关键公式要记熟，还要说得清每一步是怎么来的，写进论文前再核对一遍假设和符号。</li>
+<li><strong>让 AI 翻译前，先列一张术语表。</strong> 任务、模块和常用表达各自固定一个译法，方便把正文、图注和公式里的术语对齐。</li>
+<li><strong>接下来想试试视觉和大模型怎么结合。</strong> 做完这一轮，感觉纯视觉里能继续深挖的问题越来越难找了。下一步想看看大模型能帮我解决什么具体问题。</li>
+</ol>
+<p>CVPR 交完了，接下来还有不少东西要学。</p>
+<h2 id="AAAI-录用了"><a href="#AAAI-录用了" class="headerlink" title="AAAI 录用了"></a>AAAI 录用了</h2><p>最后放上 AAAI-27 Main Technical Track 的录用通知。收到邮件还是很开心。回头看，这个工作还有不少地方我想做得更好，但它毕竟是我迈出去的第一步，也算给研一画上了句号。</p>
+<p><img src="/images/AAAI2027/aaai-27-acceptance.png" alt="AAAI-27 主技术赛道录用通知"></p>
+<p>可以去蒙特利尔看雪吗？</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/AAAI2027/" rel="tag"># AAAI2027</a>
+              <a href="/tags/CVPR/" rel="tag"># CVPR</a>
+              <a href="/tags/%E5%BF%83%E5%BE%97/" rel="tag"># 心得</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/08/02/AAAI2027-%E6%8A%95%E7%A8%BF%E8%AE%B0%E5%BD%95/" rel="prev" title="AAAI2027 投稿记录">
+                  <i class="fa fa-angle-left"></i> AAAI2027 投稿记录
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">陶大同</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+    <span title="站点总字数">25k</span>
+  </span>
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-coffee"></i>
+    </span>
+    <span title="站点阅读时长">45 分钟</span>
+  </span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+
+<!--
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div> -->
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

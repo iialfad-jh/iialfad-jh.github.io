@@ -6,7 +6,7 @@
   <link href="https://iialfad-jh.github.io/atom.xml" rel="self"/>
   
   <link href="https://iialfad-jh.github.io/"/>
-  <updated>2026-08-02T09:20:00.006Z</updated>
+  <updated>2026-12-04T08:14:32.713Z</updated>
   <id>https://iialfad-jh.github.io/</id>
   
   <author>
@@ -15,6 +15,27 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>CVPR投稿结束&amp;AAAI结果</title>
+    <link href="https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/"/>
+    <id>https://iialfad-jh.github.io/2026/12/04/cvpr-submission-and-aaai-result/</id>
+    <published>2026-12-04T08:08:47.000Z</published>
+    <updated>2026-12-04T08:14:32.713Z</updated>
+    
+    
+    <summary type="html">&lt;p&gt;CVPR 终于交完了，AAAI 的录用通知也收到了。趁还记得最后几天是怎么过的，记一下这次投稿。&lt;/p&gt;</summary>
+    
+    
+    
+    
+    <category term="AAAI2027" scheme="https://iialfad-jh.github.io/tags/AAAI2027/"/>
+    
+    <category term="CVPR" scheme="https://iialfad-jh.github.io/tags/CVPR/"/>
+    
+    <category term="心得" scheme="https://iialfad-jh.github.io/tags/%E5%BF%83%E5%BE%97/"/>
+    
+  </entry>
   
   <entry>
     <title>AAAI2027 投稿记录</title>
@@ -155,11 +176,11 @@
     
     <category term="Private" scheme="https://iialfad-jh.github.io/tags/Private/"/>
     
-    <category term="论文笔记" scheme="https://iialfad-jh.github.io/tags/%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0/"/>
-    
     <category term="PPAR" scheme="https://iialfad-jh.github.io/tags/PPAR/"/>
     
     <category term="Domain Adaptation" scheme="https://iialfad-jh.github.io/tags/Domain-Adaptation/"/>
+    
+    <category term="论文笔记" scheme="https://iialfad-jh.github.io/tags/%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0/"/>
     
   </entry>
   
